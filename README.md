@@ -1,7 +1,7 @@
 # RamKumarSaiDeepakKhetal_AI_For_Business_Portfolio
 Applied AI Solutions for Business and Technology<br>
-RamKumarSaiDeepakKhetal<br>
-Reflection section<br>
+Ram Kumar SaiDeepak Khetal<br>
+Reflection<br>
 Across this course, I moved from foundational machine learning concepts to applying distinct modeling techniques—including classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing—to structured and text data. Working through each project strengthened my practical workflow in data preprocessing, feature exploration, model training and tuning, and interpreting results through clear visualizations. Together, these seven projects give me a stronger foundation for translating business problems into structured analytical workflows and evaluating trade-offs between model complexity and interpretability in real-world settings.<br>
 
 AI Statement<br>
